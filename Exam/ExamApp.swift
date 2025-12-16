@@ -11,7 +11,10 @@ import SwiftUI
 struct ExamApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView().environment(Appstate())
+
+
         }
     }
 }
+
